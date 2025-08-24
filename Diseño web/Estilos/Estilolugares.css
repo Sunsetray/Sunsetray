@@ -1,0 +1,43 @@
+.main-container {
+    display: flex;
+    gap: 30px; /* Espacio entre el menú y el contenido */
+    max-width: 1200px; /* Ancho máximo para centrarlo */
+    margin: 0 auto;
+    padding: 20px;
+}
+.contenido_text1
+{
+    background-color: #1b0c1a;
+    display: flex;
+    align-items: center;
+    
+}
+.h2
+{
+    color: #fffb00;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.Texto1
+{
+    color: #fadcd5; 
+    text-align: justify;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    display: flexbox;
+    width: 60%;
+    height: 0%;
+    margin-top: 10%;
+    margin-block-end: 10%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.imagen_texto:hover img
+{
+    transform: scale(1.7);
+    filter: brightness(0.5)
+}
+
+
+

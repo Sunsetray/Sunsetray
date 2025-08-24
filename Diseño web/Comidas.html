@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es"><!--Idioma de la página web-->
+<head>
+    <meta charset="UTF-8"> <!-- Para caracteres especiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="User" content="#Nombres y Apellidos completos"> <!--Autor o propietario-->
+    <link rel="StyleSheet" href="./Estilos/Estilocab.css"><!-- Enlazar con la hoja de estilo-->
+    <link rel="StyleSheet" href="./Estilos/EstilobannComida.css">
+    <link rel="stylesheet" href="./Estilos/EstiloComidas.css">
+    <link rel="stylesheet" href="./Estilos/Estilmenusec.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="icon" type="image/x-icon" href="./Imagenes/icon2.png">
+    <title>Comidas</title> <!--El título que se situa en la pestaña-->
+</head>
+<body style="background-color: #1b0c1a;">   
+<!--En esta sección agregamos dos elementos: la cabecera y el menú de navegación-->
+<header>
+    <img src="./Imagenes/Cabecera.jpg" class="cab_img"> <!--imagen de la cabecera-->
+    <nav class="menu"> <!--Esta etiqueta me permite crear mi menú de navegación-->
+        <ul class="itmenu"><!--para viñetas-->
+            <li> <a href="Inicio.html">Inicio</a></li> <!--Primer elemento de la lista-->
+            <li> <a href="Conocenos.html">Conocenos</a></li> <!--Segundo elemento de la lista-->
+            <li> <a href="Lugares.html">Lugares</a></li> <!--Tercer elemento de la lista-->
+            <li> <a href="Comidas.html">Comidas</a></li> <!--Cuarto elemento de la lista-->
+            <li> <a href="#Contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <section>
+      <section class="banner">
+         <div class="bannercontent">
+          <h1>Sunset-Ray</h1>
+          <p>
+            ¡Visita y isfruta de cada momento Aqui!
+          </p>
+      </div> 
+      </section>
+</header>
+    <div class="main-layout">
+        <aside class="sidebar-menu">
+            <nav class="menusecundario">
+                <h2>Navegación</h2>
+                <ul>
+                    <li><a href="Inicio.html">Inicio</a></li>
+                    <li><a href="Conocenos">Conócenos</a></li>
+                    <li><a href="Lugares">Lugares</a></li>
+                    <li><a href="Comidas.html">Comidas</a></li>
+                    <li><a href="#Contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="content">
+          
+            <!--En esta seccion vamos a agregar el contenido informativo del sitio web-->
+              <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="Imagenes/carrusel.jpg" class="d-block" alt="..." width="1100px" height="500">
+              </div>
+              <div class="carousel-item">
+                <img src="Imagenes/carrusel2.jpg" class="d-block w-100" alt="..."  width="1100px" height="500">
+              </div>
+              <div class="carousel-item">
+                <img src="Imagenes/carrusel3.jpg" class="d-block w-100" alt="..."  width="1100px" height="500">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+            <section class="contenido_text1" style="background-color: #1b0c1a;"> <!--Esta seccion es del contenido del sitio web-->
+                <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                        <h2>Cuy Galleta</h2>
+                        <p>El cuy una receta muy conocida por toda la region pero hay algo nuevo</p>
+                        <p>en Catambuco hay una receta propia en la que cocinan al cuy en horno</p>
+                        <p>de manera que el cuero se rompa como galleta</p>
+                </div>    
+                    <div class="Imagen_texto1">
+                    <img src="./Imagenes/Cuy.jpg" alt="Imagen_texto" class="Img" width="380">
+                    </div> 
+            </section>        
+            <section class="contenido_text1" style="background-color: #4b2138;"> <!--Esta seccion es del contenido del sitio web-->
+                <div class="Imagen_texto1">
+                    <img src="./Imagenes/BUÑUELO.jpg" alt="Imagen_texto" class="Img" width="300px" >
+                </div> 
+                <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                        <h2>Buñuelos de Harina</h2>
+                        <p>Al contrario de sus otra versiones estos buñuelos no se hacen con harina mezclada con queso.</p>
+                        <p>La masa se hace con harina de trigo y no se hacen bolita si no que se dejan caer al aceite caliente</p>
+                        <p>usualemte se los espolvorea con azucar o se les echa miel de abeja en cruz</p>
+                </div>    
+
+            </section>        
+            <section class="contenido_text1" style="background-color: #1b0c1a;"> <!--Esta seccion es del contenido del sitio web-->
+                <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                        <h2>Arepas</h2>
+                        <p>Colombia es mundialmente conocida por las arepas</p>
+                        <p>Nariño tiene su estilo para prepararlas se mezcla</p>
+                        <p>la harina para luego amasar y frintar</p>
+                        <p>ya depende del lugar el tamaño de las arepas</p>
+            </div>    
+                <div class="Imagen_texto1">
+                    <img src="./Imagenes/Arepa.jpg" alt="Imagen_texto" class="Img" width="360px">
+                </div> 
+            </section>
+                <section class="contenido_text1" style="background-color: #4b2138;"> <!--Esta seccion es del contenido del sitio web-->
+                    <div class="Imagen_texto1">
+                        <img src="./Imagenes/Champus.jpg" alt="Imagen_texto" class="Img" width="400px">
+                    </div> 
+                    <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                            <h2>Champus</h2>
+                            <p>Esta es una de las recetas que son conocidas en Colombia</p>
+                            <p>puesto a que nosotros le agregamos lulo y añejo</p>
+                            <p>en diciembre es donde toma popularidad</p>
+                    </div>    
+                      
+                </section>
+                <section class="contenido_text1" style="background-color: #1b0c1a;"> <!--Esta seccion es del contenido del sitio web-->
+                    <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                            <h2>Frtiso Pastuso</h2>
+                            <p>Muy popular en Pasto se vende en muchos lugares en la region</p>
+                            <p> ya que es facil de preparar conformado por crispetas, papas y carne</p>
+                            <p> ademas de un tipo de aji especial</p>
+                            <p>ya que este aji es originario de aqui hecho con mani y huevo</p>
+                    </div>    
+                        <div class="Imagen_texto1">
+                            <img src="./Imagenes/frito.jpg" alt="Imagen_texto" class="Img" width="380">
+                        </div> 
+                </section>
+                <section class="contenido_text1" style="background-color: #4b2138;"> <!--Esta seccion es del contenido del sitio web-->
+                    <div class="Imagen_texto1">
+                        <img src="./Imagenes/Trucba.jpg" alt="Imagen_texto" class="Img" width="380">
+                    </div> 
+                    <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                            <h2>Trucha</h2>
+                            <p>La trucha que normalmente viene de la laguna de la cocha</p>
+                            <p> es cocinada en varias formas</p>
+                            <p>se suele hacer apanada, asada o frita </p>
+                            <p>acompañada de patacones y su confiable limon</p>
+                    </div>    
+                        
+                </section>
+
+            </main>
+    </div>
+
+    <footer ID="Contacto">
+        <footer class="text-white text-center py-3 margin-top:auto" style="background-color: black;">
+          <div class="container" >
+            <h4>Sunset-Ray</h4>
+              <!--REDES SOCIALES-->
+              <div>
+                  <DIV class="d-flex justify-content-center mb-3">
+                  <a href="https://wa.me/qr/WCVFNPVFNFV3O1" class="text-white me-3" target="_blank">
+                      <i class="bi bi-whatsapp"> Whatsapp</i>
+                  </a>  
+                  <a href="https://www.instagram.com/_sunset.ray_/" class="text-white me-3" target="_blank">
+                      <i class="bi bi-instagram"> Instagram</i>
+                  </a>
+                  <a href="https://github.com/Sunsetray" class="text-white me-3" target="_blank">
+                      <i class="bi bi-github"> Github</i>
+                  </a>
+              </DIv>
+              <small>&copy: 2025 Derechos reservados Nicolas Ortega</small>  
+          </div>
+      </footer>
+      </footer>
+
+</body>
+
+    <!--final bosstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
+            
+            
+           

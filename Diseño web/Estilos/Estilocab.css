@@ -1,0 +1,36 @@
+.cab_img
+{
+    width: 100%;
+    height: 500px;
+}
+.menu /* Estructura principal*/
+{
+    background-color: #4b2138; /* Este es el color del relleno*/
+    width: 100%; /*esta propiedad define el ancho del menú*/
+    display: inline-block;
+    text-align: center; 
+    
+}
+.itmenu
+{
+    font-family: 'Times New Roman', Times, serif; /*Tipo de fuente*/
+    font-size: 25pt;
+    
+}
+.itmenu li
+{
+    display: inline-block;
+    align-items: center;
+}
+.itmenu li > a /* Esta propiedad de aqui la empleo para quitar el hipervinculo*/
+{
+    text-decoration: none;
+    color: #fadcd5;
+    padding: 10px 10px;
+}
+.itmenu li > a:hover /*Esta propiedad es para cuando el puntero se posiciona en el menú*/
+{
+    background-color: rgb(255, 255, 255);
+    color:rgb(0, 11, 167);
+    padding: 20px;
+}

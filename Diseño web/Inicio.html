@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es"><!--Idioma de la página web-->
+<head>
+    <meta charset="UTF-8"> <!-- Para caracteres especiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="User" content="#Nombres y Apellidos completos"> <!--Autor o propietario-->
+    <link rel="StyleSheet" href="./Estilos/Estilocab.css"><!-- Enlazar con la hoja de estilo-->
+    <link rel="StyleSheet" href="./Estilos/Estilobann.css">
+    <link rel="stylesheet" href="./Estilos/Estiloinicio.css">
+    <link rel="stylesheet" href="./Estilos/Estilmenusec.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="icon" type="image/x-icon" href="./Imagenes/icon1.png">
+    <title>Sunset-Ray</title> <!--El título que se situa en la pestaña-->
+</head>
+<body style="background-color: #1b0c1a;">   
+<!--En esta sección agregamos dos elementos: la cabecera y el menú de navegación-->
+<header>
+    <img src="./Imagenes/Cabecera.jpg" class="cab_img"> <!--imagen de la cabecera-->
+    <nav class="menu"> <!--Esta etiqueta me permite crear mi menú de navegación-->
+        <ul class="itmenu"><!--para viñetas-->
+            <li> <a href="Inicio.html">Inicio</a></li> <!--Primer elemento de la lista-->
+            <li> <a href="Conocenos.html">Conocenos</a></li> <!--Segundo elemento de la lista-->
+            <li> <a href="Lugares.html">Lugares</a></li> <!--Tercer elemento de la lista-->
+            <li> <a href="Comidas.html">Comidas</a></li> <!--Cuarto elemento de la lista-->
+            <li> <a href="#Contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <section>
+      <section class="banner">
+         <div class="bannercontent">
+          <h1>Sunset-Ray</h1>
+          <p>
+            ¡Visita y isfruta de cada momento Aqui!
+          </p>
+      </div> 
+      </section>
+</header>
+    <div class="main-layout">
+        <aside class="sidebar-menu">
+            <nav class="menusecundario">
+                <h2>Navegación</h2>
+                <ul>
+                    <li><a href="./Inicio.html">Inicio</a></li>
+                    <li><a href="./Conocenos.html">Conócenos</a></li>
+                    <li><a href="./Lugares.html">Lugares</a></li>
+                    <li><a href="./Comidas.html">Comidas</a></li>
+                    <li><a href="#Contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="content">
+          
+            <!--En esta seccion vamos a agregar el contenido informativo del sitio web-->
+              <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="Imagenes/carrusel.jpg" class="d-block" alt="..." width="1400px" height="700">
+              </div>
+              <div class="carousel-item">
+                <img src="Imagenes/carrusel2.jpg" class="d-block w-100" alt="..." width="1400px" height="700">
+              </div>
+              <div class="carousel-item">
+                <img src="Imagenes/carrusel3.jpg" class="d-block w-100" alt="..." width="1400px" height="700">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+          <section class="contenido_text1" style="background-color: #4b2138;"> <!--Esta seccion es del contenido del sitio web-->
+            <div class="Imagen_texto">
+                  <img src="./Imagenes/Laguna verde.jpg" alt="Imagen_texto" class="Img" width="480px" postion="right" >
+               </div>
+       <div class="container">
+         <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                   <h2>¿Donde quieres ir?</h2>
+                   <p>Nariño es una region muy diversa donde puedes encontrar de muchas aventuras</p>
+                   <p>tenemos desde lagunas, valles, pueblos de todo tipo y comidas</p>
+                   <p>ademas de sitios llenos de conocimiento para ti</p>
+           </div>    
+              
+       </section>
+       <section class="contenido_text1"> <!--Esta seccion es del contenido del sitio web-->
+         <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                 <h2>¿Que quieres comer?</h2>
+                 <p>Nosotros somos muy variados en tema de culturas por eso</p>
+                 <p>llegamos a variar hasta en la comidas al tener muchas y variadas</p>
+                 <p>aqui podras encontrar de todo tipo</p>
+         </div>    
+             <div class="Imagen_texto1" >
+                <img src="./Imagenes/Catambuco.jpg" alt="Imagen_texto" class="Img" width="550px">
+             </div> 
+         </section>
+         <section class="contenido_text1" style="background-color: #4b2138;"> <!--Esta seccion es del contenido del sitio web-->
+           <div class="Imagen_texto1">
+             <img src="./Imagenes/Imagen informacion.jpg" alt="Imagen_texto" class="Img" width="420px">
+         </div>
+           <div class="Texto1"><!--Esta primera etiqueta es para el bloque de texto-->
+                   <h2>¿Donde quieres ir?</h2>
+                   <p>Nariño es una region muy diversa donde puedes encontrar de muchas aventuras</p>
+                   <p>tenemos desde lagunas, valles, pueblos de todo tipo y comidas</p>
+                   <p>ademas de sitios llenos de conocimiento para ti</p>
+           </div>   
+         </section>
+            </main>
+    </div>
+
+    <footer ID="Contacto">
+      <footer class="text-white text-center py-3 margin-top:auto" style="background-color: black;">
+        <div class="container" >
+          <h4>Sunset-Ray</h4>
+            <!--REDES SOCIALES-->
+            <div>
+                <DIV class="d-flex justify-content-center mb-3">
+                <a href="https://wa.me/qr/WCVFNPVFNFV3O1" class="text-white me-3" target="_blank">
+                    <i class="bi bi-whatsapp"> Whatsapp</i>
+                </a>  
+                <a href="https://www.instagram.com/_sunset.ray_/" class="text-white me-3" target="_blank">
+                    <i class="bi bi-instagram"> Instagram</i>
+                </a>
+                <a href="https://github.com/Sunsetray" class="text-white me-3" target="_blank">
+                    <i class="bi bi-github"> Github</i>
+                </a>
+            </DIv>
+            <small>&copy: 2025 Derechos reservados Nicolas Ortega</small>  
+        </div>
+    </footer>
+    </footer>
+</body>
+
+    <!--final bosstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
